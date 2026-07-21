@@ -1,3 +1,8 @@
-hod = nishant@gmail.com
-pass = nishant@123
+hod = om@gmail.com
+pass = om@123
 
+staff = siddharth@gmail.com
+pass = sid@123
+
+student = nishantjadhav1911@gmail.com
+pass = nish@123
